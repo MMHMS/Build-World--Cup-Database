@@ -1,0 +1,90 @@
+    1  sql --username=freecodecamp --dbname=postgres
+    2  psql --username=freecodecamp --dbname=postgres
+    3  clear
+    4  a.CREATE DATABASE worldcup;
+    5  CREATE DATABASE worldcup;
+    6  clear
+    7  psql --username=freecodecamp --dbname=postgres
+    8  psql --username=freecodecamp --dbname=postgres
+    9  chmod +x insert_data.sh
+   10  chmod +x queries.sh
+   11  \d
+   12  \d world cup
+   13  \d worldcup
+   14  \l worldcup
+   15  l
+   16  ls
+   17  \ls worldcup
+   18  psql --username=freecodecamp --dbname=postgres
+   19  ./insert_data.sh
+   20  ./insert_data.sh
+   21  ./insert_data.sh
+   22  ./insert_data.sh
+   23  ./insert_data.sh
+   24  ./insert_data.sh
+   25  ./insert_data.sh
+   26  ./insert_data.sh
+   27  ./insert_data.sh
+   28  ./insert_data.sh
+   29  ./insert_data.sh
+   30  ./insert_data.sh
+   31  ./insert_data.sh
+   32  ./insert_data.sh
+   33  psql --username=freecodecamp --dbname=postgres
+   34  ./insert_data.sh
+   35  ./insert_data.sh
+   36  ./insert_data.sh
+   37  ./insert_data.sh
+   38  ./insert_data.sh
+   39  ./insert_data.sh
+   40  ./insert_data.sh
+   41  ./insert_data.sh
+   42  ./insert_data.sh
+   43  ./insert_data.sh
+   44  ./insert_data.sh
+   45  ./insert_data.sh
+   46  ./insert_data.sh
+   47  ./insert_data.sh
+   48  ./insert_data.sh
+   49  ./insert_data.sh
+   50  ./insert_data.sh
+   51  ./insert_data.sh
+   52  ./insert_data.sh
+   53  ./insert_data.sh
+   54  ./insert_data.sh
+   55  ./insert_data.sh
+   56  ./insert_data.sh
+   57  ./insert_data.sh
+   58  psql --username=freecodecamp --dbname=postgres
+   59  psql --username=freecodecamp --dbname=postgres
+   60  ./insert_data.sh
+   61  ./insert_data.sh
+   62  ./insert_data.sh
+   63  ./insert_data.sh
+   64  ./insert_data.sh
+   65  ./insert_data.sh
+   66  ./insert_data.sh
+   67  CLEAR
+   68  clear
+   69  clear
+   70  ./insert_data.sh
+   71  CLEAR
+   72  clear
+   73  ./insert_data.sh
+   74  psql --username=freecodecamp --dbname=postgres
+   75  ./queries.sh
+   76  ./queries.sh
+   77  ./queries.sh
+   78  clear
+   79  ./insert_data.sh
+   80  ./queries.sh
+   81  ./queries.sh
+   82  ./queries.sh
+   83  ./queries.sh
+   84  ./queries.sh
+   85  ./queries.sh
+   86  ./insert_data.sh
+   87  ./insert_data.sh
+   88  ./insert_data.sh
+   89  pg_dump -cC --inserts -U freecodecamp worldcup > worldcup.sql
+   90  history > Historico_terminal.txt

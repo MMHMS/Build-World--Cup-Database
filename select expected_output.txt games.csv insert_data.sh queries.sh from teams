@@ -1,0 +1,63 @@
+ game_id | year |     round     | winner_id | opponent_id | winner_goals | opponent_goals 
+---------+------+---------------+-----------+-------------+--------------+----------------
+      66 | 2018 | Final         |       390 |         391 |            4 |              2
+      67 | 2018 | Third Place   |       392 |         393 |            2 |              0
+      68 | 2018 | Semi-Final    |       392 |         393 |            2 |              1
+      69 | 2018 | Semi-Final    |       392 |         392 |            1 |              0
+      70 | 2018 | Quarter-Final |       392 |         394 |            3 |              2
+      71 | 2018 | Quarter-Final |       392 |         395 |            2 |              0
+      72 | 2018 | Quarter-Final |       392 |         396 |            2 |              1
+      73 | 2018 | Quarter-Final |       392 |         397 |            2 |              0
+      74 | 2018 | Eighth-Final  |       392 |         398 |            2 |              1
+      75 | 2018 | Eighth-Final  |       392 |         399 |            1 |              0
+      76 | 2018 | Eighth-Final  |       392 |         400 |            3 |              2
+      77 | 2018 | Eighth-Final  |       392 |         401 |            2 |              0
+      78 | 2018 | Eighth-Final  |       392 |         402 |            2 |              1
+      79 | 2018 | Eighth-Final  |       392 |         403 |            2 |              1
+      80 | 2018 | Eighth-Final  |       392 |         404 |            2 |              1
+      81 | 2018 | Eighth-Final  |       392 |         405 |            4 |              3
+      82 | 2014 | Final         |       406 |         405 |            1 |              0
+      83 | 2014 | Third Place   |       407 |         396 |            3 |              0
+      84 | 2014 | Semi-Final    |       407 |         407 |            1 |              0
+      85 | 2014 | Semi-Final    |       407 |         396 |            7 |              1
+      86 | 2014 | Quarter-Final |       407 |         408 |            1 |              0
+      87 | 2014 | Quarter-Final |       407 |         392 |            1 |              0
+      88 | 2014 | Quarter-Final |       407 |         398 |            2 |              1
+      89 | 2014 | Quarter-Final |       407 |         390 |            1 |              0
+      90 | 2014 | Eighth-Final  |       407 |         409 |            2 |              1
+      91 | 2014 | Eighth-Final  |       407 |         397 |            2 |              0
+      92 | 2014 | Eighth-Final  |       407 |         410 |            2 |              0
+      93 | 2014 | Eighth-Final  |       407 |         411 |            2 |              1
+      94 | 2014 | Eighth-Final  |       407 |         401 |            2 |              1
+      95 | 2014 | Eighth-Final  |       407 |         412 |            2 |              1
+      96 | 2014 | Eighth-Final  |       407 |         399 |            1 |              0
+      97 | 2014 | Eighth-Final  |       407 |         413 |            2 |              1
+(32 rows)
+
+ team_id |     name      
+---------+---------------
+     685 | France
+     686 | Croatia
+     687 | Belgium
+     688 | England
+     689 | Russia
+     690 | Sweden
+     691 | Brazil
+     692 | Uruguay
+     693 | Colombia
+     694 | Switzerland
+     695 | Japan
+     696 | Mexico
+     697 | Denmark
+     698 | Spain
+     699 | Portugal
+     700 | Argentina
+     701 | Germany
+     702 | Netherlands
+     703 | Costa Rica
+     704 | Chile
+     705 | Nigeria
+     706 | Algeria
+     707 | Greece
+     708 | United States
+(24 rows)

@@ -260,3 +260,11 @@ clear
 ./queries.sh
 ./insert_data.sh
 ./insert_data.sh
+./insert_data.sh
+pg_dump -cC --inserts -U freecodecamp worldcup > worldcup.sql
+history > Historico_terminal.txt
+clear
+git remote -v
+git remote add origin https://github.com/MMHMS/Build-World--Cup-Database.git
+git remote -v
+git add .
